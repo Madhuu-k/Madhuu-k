@@ -25,7 +25,7 @@
 
 ## 🚀 About Me
 
-- 🎓 <b>Education:</b> 3rd Year B.Tech Student  
+- 🎓 <b>Education:</b> Final Year B.Tech Student  
 - 💼 <b>Focus:</b> Full Stack Web, Open Source, AI, Competitive Programming  
 - 🌱 <b>Currently:</b> Building highlight worthy projects, mastering DSA, contributing to open source  
 - 🏅 <b>Strengths:</b> Problem Solving, Fast Learner, Teamwork, Clean Code  
