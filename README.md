@@ -14,7 +14,7 @@
 </h1>
 
 <p align="center">
-  <b>Final Year B.Tech Student in Comp. Science </b> &nbsp;|&nbsp; <b>AI / ML Engineer </b> &nbsp;|&nbsp; <b>India</b>
+  <b>Final Year B.Tech CS Student  </b> &nbsp;|&nbsp; <b>AI / ML Engineer </b> &nbsp;|&nbsp; <b>India</b>
 </p>
 <p align="center">
   🚀 Passionate about building impactful ML Systems.<br/>
