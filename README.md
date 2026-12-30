@@ -14,7 +14,7 @@
 </h1>
 
 <p align="center">
-  <b>Final Year B.Tech Student</b> &nbsp;|&nbsp; <b>Software Engineer</b> &nbsp;|&nbsp; <b>India</b>
+  <b>Final Year B.Tech Student in Comp. Science </b> &nbsp;|&nbsp; <b>AI / ML Engineer </b> &nbsp;|&nbsp; <b>India</b>
 </p>
 <p align="center">
   🚀 Passionate about building impactful ML Systems.<br/>
@@ -26,7 +26,7 @@
 ## 🚀 About Me
 
 - 🎓 <b>Education:</b> Final Year B.Tech Student  
-- 💼 <b>Focus:</b> Full Stack Web, Open Source, AI, Competitive Programming  
+- 💼 <b>Focus:</b> Working on intelligent ML Systems, Full Stack Web, Open Source, Competitive Programming  
 - 🌱 <b>Currently:</b> Building highlight worthy projects, mastering DSA, contributing to open source  
 - 🏅 <b>Strengths:</b> Problem Solving, Fast Learner, Teamwork, Clean Code  
 
